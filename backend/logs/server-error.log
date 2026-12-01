@@ -1,0 +1,23 @@
+INFO:     Started server process [3780]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:nova:Direct tool web_search => {'ok': True, 'result': {'query': 'the latest ai technology news', 'source': 'DuckDuckGo', 'results': [{'title': 'Google News - Artificial intelligence - Latest', 'url': 'https://news.google.com/topics/CAAqJAgKIh5DQkFTRUFvSEwyMHZNRzFyZWhJRlpXNHRSMElvQUFQAQ', 'description': 'Read full articles, watch videos, browse thousands of titles and more on the "Artificial intelligence" topic with Google News.'}, {'title': 'Artificial Intelligence - Latest AI News and Analysis - WSJ.com', 'url': 'https://www.wsj.com/tech/ai', 'description': 'The latest artificial intelligence news coverage focusing on the technology, tools and the companies building AI technology.'}, {'title': 'The AI Race: Trending News, Latest Updates, Analysis', 'url': 'https://www.bloomberg.com/latest/the-ai-race', 'description': 'See the latest on The AI Race. From breaking news to in-depth reporting, Bloomberg tracks the full story in real time.'}, {'title': 'AI News: Artificial Intelligence Stories, Ranked | AI Weekly', 'url': 'https://aiweekly.co/', 'description': "Today's most important AI news, ranked and explained. Track artificial intelligence models, agents, funding, policy and research with updates throughout the day."}, {'title': 'AI News | Latest Headlines and Developments | Reuters', 'url': 'https://www.reuters.com/technology/artificial-intelligence/', 'description': 'Explore the latest artificial intelligence news with Reuters - from AI breakthroughs and technology trends to regulation, ethics, business and global impact.'}]}}
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:1234/v1/models "HTTP/1.1 200 OK"

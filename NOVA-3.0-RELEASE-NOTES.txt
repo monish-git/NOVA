@@ -1,0 +1,10 @@
+NOVA 3.0 UPDATE
+- Premium responsive UI and six navigation sections.
+- Fixed app launching with deterministic allowlisted intents; Granite does not need to produce valid JSON to launch Notepad.
+- Fixed backend tool-call normalization and truthful tool-result reporting.
+- Local SQLite memory and activity history.
+- Voice replies using installed Windows speech voices.
+- Optional microphone input and Hey NOVA listener where supported by the Electron speech service.
+- Ctrl+Space global shortcut to show NOVA; Ctrl+Shift+Q quits.
+Limitations: speech input and wake phrase are not guaranteed offline. Hey NOVA is an optional in-app listener, not an always-on native Windows wake engine.
+Checks performed: Python syntax, JSON syntax, Electron main-process JavaScript syntax, deterministic app intent, arithmetic intent, and Granite JSON tool-call parsing. Full Windows/Electron end-to-end testing is still required on the target PC.

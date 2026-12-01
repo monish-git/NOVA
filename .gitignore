@@ -1,0 +1,8 @@
+backend/.env
+backend/.venv/
+backend/data/*
+!backend/data/.gitkeep
+desktop/node_modules/
+desktop/dist/
+__pycache__/
+*.pyc
